@@ -3,7 +3,7 @@ layout: post
 title: "동아시아출토문헌연구회 정기발표회 (2026년 11월) &#10092;로마 아우구스투스 황제와 진시황의 석각 문화 비교: ｢업적록｣과 칠각석을 중심으로&#10093;"
 author: ghim-gwanglim
 categories: [ Forum ]
-tags: [ China, Rome, Forum, sticky ]
+tags: [ China, Rome, Forum ]
 image: assets/images/post/western-eastern-emperor-inscription.jpg
 ---
 
