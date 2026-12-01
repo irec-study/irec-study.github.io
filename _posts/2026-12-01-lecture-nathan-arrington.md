@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "해외 석학 초청 강연: &#10092;그리스인들은  (자신들이)  신들을 만질 수 있다고 생각했을까?&#10093; (네이선 애링턴  / 프린스턴대 교수)"
+title:  "해외 석학 초청 강연: &#10092;그리스인들은 (자신들이) 신들을  만질 수 있다고 생각했을까?&#10093; (네이선 애링턴  / 프린스턴대 교수)"
 author: shim-jaehoon
 categories: [ "연구소소식" ]
 tags: [ greek, lecture, event, sticky ]
@@ -36,7 +36,7 @@ image: assets/images/post/nathan-arrington.jpg
 - 강연자: __네이선 애링턴 Nathan T. Arrington__
   - 프린스턴대학 미술·고고학과 학과장 
   - 고전기 그리스 고고학자
-- 강연주제: __그리스인들은  (자신들이)  신들을 만질 수 다고  생각했을까?__Did the Greeks (Think They Could)  Touch Their Gods
+- 강연주제: __그리스인들은 (자신들이) 신들을 만질 수 있다고 생각했을까?__ Did the Greeks (Think They Could) Touch Their Gods?
 - 일정: 2026년 12월 11일 (금)  15:00-17:00
 - 장소: 단국대 죽전캠퍼스 사범관 208호
 - 진행
