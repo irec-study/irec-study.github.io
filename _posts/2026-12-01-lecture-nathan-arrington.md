@@ -3,7 +3,7 @@ layout: post
 title:  "해외 석학 초청 강연: &#10092;그리스인들은 (자신들이) 신들을  만질 수 있다고 생각했을까?&#10093; (네이선 애링턴  / 프린스턴대 교수)"
 author: shim-jaehoon
 categories: [ "연구소소식" ]
-tags: [ greek, lecture, event, sticky ]
+tags: [ greek, lecture, event ]
 image: assets/images/post/nathan-arrington.jpg
 ---
 
